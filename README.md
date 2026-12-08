@@ -59,6 +59,7 @@
 
 ## ⚡ Fakta Menarik
 - 🐱 I love cats!
+- Americano!
 - 🍵 Matcha addict
 - 📚 Suka nulis novel di waktu luang
 - 🎮 Gamer: Genshin Impact, Honkai Star Rail, FNAF
